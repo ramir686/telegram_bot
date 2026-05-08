@@ -1,9 +1,15 @@
-# Dependencies
-.psci_modules
-.spago
-bower_components
-node_modules
-
-# Generated files
-.psci
-output
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+venv/
+bot_env/
+env/
+ENV/
+.DS_Store
+*.log
+*.pid
+*.seed
+*.pid.lock
